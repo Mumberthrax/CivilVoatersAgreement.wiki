@@ -38,3 +38,7 @@ During the second week, no new changes will be permitted to be voted on, only th
 At the end of the two-week voting process, everything is tallied up, and a final version is compiled for community review. If most everyone is content with it, it will be given a new version number and posted for users to sign their agreement with and support of it.
 
 The exact mechanisms for the voting process is still in the brainstorming phase. Depending on the amount and variety of changes submitted, we may have to adopt various strategies to make for a convenient voting process.
+
+### Forks and Authority
+
+This version of the Civil Voaters' Agreement is technically the first, and that doesn't make it authoritative or any more official than any other version. The agreement is licensed under the WTFPL public license, so anyone can copy it and do whatever they want with it. As signing the agreement is entirely voluntary, the only determining factor as far as authority goes is whether this version has popular support. The point is, this is totally libre. If you don't like it, make a pull request. If you don't like how the requests are handled, make a version of your own - there are likely others who feel similarly and would appreciate it. We'll try to help make sure variants and re-writes are visible on /v/voatersagreement if we know about them.
