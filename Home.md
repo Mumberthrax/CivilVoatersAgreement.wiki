@@ -19,7 +19,7 @@ The Agreement can be found at https://github.com/Mumberthrax/CivilVoatersAgreeme
 
 ### Origins
 
-The CVA was originally inspired by [@six](https://voat.co/user/six)'s post here: an appeal to reason: [making voat into something great, not the shadow of reddit/digg/fark/etc](https://voat.co/v/Voat/comments/76797)
+The CVA was originally inspired by [@six](https://voat.co/user/six)'s post here: [an appeal to reason: making voat into something great, not the shadow of reddit/digg/fark/etc](https://voat.co/v/Voat/comments/76797)
 
 The CVA was also inspired in part by the concept behind the [Reddiquette](https://www.reddit.com/wiki/reddiquette) on reddit.com. Its implementation is different in that it is intended to be regularly reviewed and revised by the community, and it implicitly invites those who agree to it to sign their name in a symbolic act. The idea here is that signing means you've thought about it and made a conscious choice to adhere to the values it describes, meaning because of that symbolic act you are more likely to hold yourself to a higher accountability than just glancing through the list once and forgetting about it. These two differences from the reddiquette are hoped to promote a higher level of valuation of the values and habits described by the community.
 
